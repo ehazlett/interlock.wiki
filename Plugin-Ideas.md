@@ -12,3 +12,4 @@ Ideas for plugins.
 | | Logger | Centralized logger / forwarder |
 | | Route53 | DNS record management for containers |
 | | [Conduit](https://github.com/ehazlett/conduit) | Deployment for containers based upon hooks |
+| | External Integration | Relay events to external scripts |
