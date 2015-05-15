@@ -1,0 +1,11 @@
+Ideas for plugins.
+
+| Name | Description |
+| ----- | ----- |
+| Recovery | Automatically recover containers based upon rules / conditions |
+| [Prometheus](http://prometheus.io) | Automatically forward container stats to a Prometheus server |
+| Balancer | Automatically balance containers across a Swarm cluster |
+| Notifier | Notifications based upon conditions (container start, stop, kill, etc) |
+| Logger | Centralized logger / forwarder |
+| Route53 | DNS record management for containers |
+| [Conduit](https://github.com/ehazlett/conduit) | Deployment for containers based upon hooks |
