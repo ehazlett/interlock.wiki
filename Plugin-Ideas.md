@@ -2,6 +2,8 @@ Ideas for plugins.
 
 | Name | Description |
 | ----- | ----- |
+| [HAProxy](http://haproxy.org) | Load balancing with HAProxy |
+| [Nginx](http://nginx.org) | Load balancing with Nginx |
 | Recovery | Automatically recover containers based upon rules / conditions |
 | [Prometheus](http://prometheus.io) | Automatically forward container stats to a Prometheus server |
 | Balancer | Automatically balance containers across a Swarm cluster |
