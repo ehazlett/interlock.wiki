@@ -2,10 +2,11 @@ Ideas for plugins.
 
 | | Name | Description |
 | ----- | ----- | ----- |
-| | [HAProxy](http://haproxy.org) | Load balancing with HAProxy |
-| | [Nginx](http://nginx.org) | Load balancing with Nginx |
+| ✓ | [HAProxy](http://haproxy.org) | Load balancing with HAProxy |
+| ✓ | [Nginx](http://nginx.org) | Load balancing with Nginx |
 | | Recovery | Automatically recover containers based upon rules / conditions |
-| | [Prometheus](http://prometheus.io) | Automatically forward container stats to a Prometheus server |
+| | [Prometheus](http://prometheus.io) | Forward container stats to a Prometheus server |
+| ✓ | Carbon | Forward container stats to a Carbon server |
 | | Balancer | Automatically balance containers across a Swarm cluster |
 | | Notifier | Notifications based upon conditions (container start, stop, kill, etc) - webhooks? |
 | | Logger | Centralized logger / forwarder |
