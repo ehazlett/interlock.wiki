@@ -3,7 +3,7 @@ Ideas for plugins.
 | | Name | Description | Notes |
 | ----- | ----- | ----- | ----- |
 | ✓ | [HAProxy](http://haproxy.org) | Load balancing with HAProxy | |
-| | [Nginx](http://nginx.org) | Load balancing with Nginx | [Pull Request](https://github.com/ehazlett/interlock/pull/34) |
+| ✓ | [Nginx](http://nginx.org) | Load balancing with Nginx | |
 | | Recovery | Automatically recover containers based upon rules / conditions | |
 | | [Prometheus](http://prometheus.io) | Forward container stats to a Prometheus server | |
 | ✓ | Carbon | Forward container stats to a Carbon server | |
