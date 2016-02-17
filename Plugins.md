@@ -13,4 +13,4 @@ Ideas for plugins.
 | | Route53 | DNS record management for containers | |
 | | dnsmasq | DNS record management for containers | |
 | | [Conduit](https://github.com/ehazlett/conduit) | Deployment for containers based upon hooks | |
-| | External | Relay events to external scripts | [Pull Request](https://github.com/ehazlett/interlock/pull/33) thx! @normalfaults |
+| | External | Relay events to external scripts | |
