@@ -6,7 +6,7 @@ Ideas for plugins.
 | ✓ | [Nginx](http://nginx.org) | Load balancing with Nginx | |
 | | Recovery | Automatically recover containers based upon rules / conditions | |
 | | [Prometheus](http://prometheus.io) | Container stats / alerts to a Prometheus server | |
-| ✓ | Carbon | Forward container stats to a Carbon server | |
+| | Carbon | Forward container stats to a Carbon server | |
 | | Balancer | Automatically balance containers across a Swarm cluster | |
 | | Notifier | Notifications based upon conditions (container start, stop, kill, etc) - webhooks? | |
 | | Logger | Centralized logger / forwarder | |
